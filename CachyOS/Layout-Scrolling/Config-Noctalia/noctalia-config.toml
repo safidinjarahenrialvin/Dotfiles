@@ -1,0 +1,421 @@
+[accessibility]
+ui_scale = 1.2
+
+[bar]
+order = [ "default" ]
+
+    [bar.default]
+    background_opacity = 0.8999999798834324
+    center = [ "taskbar" ]
+    color = "secondary"
+    concave_edge_corners = true
+    end = [ "tray", "spacer_1", "group:g1", "spacer_1", "group:g3", "spacer_1", "session" ]
+    font_scale = 1.1999999806284904
+    margin_edge = 0
+    margin_ends = 0
+    position = "left"
+    radius_bottom_left = 0
+    radius_bottom_right = 12
+    radius_top_left = 0
+    radius_top_right = 12
+    scale = 1.2000000104308128
+    start = [ "control-center", "spacer_1", "clock", "spacer_1", "group:g2" ]
+    thickness = 40
+    widget_spacing = 12
+
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "secondary"
+        border_width = 0.5
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "cpu", "ram", "temp" ]
+        opacity = 0.5
+        padding = 8.0
+
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "secondary"
+        border_width = 0.5
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "notifications", "privacy", "network", "bluetooth", "brightness", "volume" ]
+        opacity = 0.5
+        padding = 8.0
+
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "secondary"
+        border_width = 0.5
+        enabled = true
+        fill = "surface_container"
+        id = "g3"
+        members = [ "media", "wallhaven", "battery" ]
+        opacity = 0.5
+        padding = 8.0
+
+[battery]
+warning_threshold = 40
+
+[bluetooth]
+connect_when_enabled = true
+
+[calendar]
+enabled = true
+
+    [calendar.account.personal_google]
+    type = "google"
+
+[control_center]
+sidebar_section = "none"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+auto_hide = true
+enabled = true
+launcher_position = "start"
+position = "right"
+reserve_space = false
+show_dots = true
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 660.0
+
+[location]
+address = "Antsiranana, Madagascar"
+
+[lockscreen]
+blurred_desktop = true
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1", "lockscreen-widget-0000000000000001" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 807.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.9
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 0.9500000000000001
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 272.0
+    box_width = 784.0
+    cx = 960.0
+    cy = 508.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+
+[nightlight]
+enabled = true
+
+[notification]
+background_opacity = 0.8999999798834324
+
+[osd]
+background_opacity = 0.8999999798834324
+
+[plugin_settings."noctalia/wallhaven"]
+browser_placement = "floating"
+browser_position = "center"
+download_dir = "/home/henri-alvin/Images/Wallpapers"
+
+[plugins]
+enabled = [
+    "noctalia/lyrics",
+    "noctalia/notes",
+    "noctalia/screen_recorder",
+    "noctalia/kaomoji",
+    "noctalia/translator",
+    "noctalia/timer",
+    "noctalia/mpvpaper",
+    "noctalia/wallhaven",
+    "noctalia/wallpaper_depth",
+    "noctalia/umbriel-companion",
+    "barrulus/umbriel-shaders",
+    "noctalia/world_clock"
+]
+
+[shell]
+clipboard_image_action_command = "swash --stdin --name \"swash-$(date +'%Y-%m-%d_%H:%M:%S').png\""
+launch_apps_as_systemd_services = true
+polkit_agent = true
+settings_show_advanced = true
+
+    [shell.greeter_sync]
+    auto_sync = false
+
+    [shell.launcher]
+    default_view = "all"
+
+    [shell.panel]
+    open_near_click_control_center = true
+    session_placement = "floating"
+    session_position = "bottom_center"
+    transparency_mode = "soft"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+
+    [shell.screen_corners]
+    enabled = true
+
+    [shell.screenshot]
+    copy_to_clipboard = false
+    pipe_command = "swash --stdin --name \"swash-$(date +'%Y-%m-%d_%H:%M:%S').png\""
+    pipe_to_command = true
+    save_to_file = false
+
+    [shell.session]
+    grid_columns = 1
+
+        [[shell.session.actions]]
+        action = "lock"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "1"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "logout"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "2"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "lock_and_suspend"
+        countdown_seconds = 3.0
+        enabled = true
+        shortcut = "3"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "reboot"
+        countdown_seconds = 3.0
+        enabled = true
+        shortcut = "4"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "shutdown"
+        countdown_seconds = 3.0
+        enabled = true
+        shortcut = "5"
+        variant = "destructive"
+
+[system.monitor]
+gpu_poll_seconds = 2
+
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "kcolorscheme", "kitty", "qt", "alacritty" ]
+
+[wallpaper]
+directory = "/home/henri-alvin/Images/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+
+    [wallpaper.last]
+    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+
+[widget.battery]
+color = "secondary"
+show_label = false
+
+[widget.bluetooth]
+color = "secondary"
+
+[widget.brightness]
+color = "secondary"
+show_label = false
+
+[widget.clock]
+color = "secondary"
+format = "{:%H:%M %A %m/%d/%y}"
+tooltip_format = "{:%A %d %B %Y}"
+vertical_format = "{:%H\\n%M}"
+
+[widget.control-center]
+custom_image = "/usr/share/icons/cachyos.svg"
+scale = 1.2000000000000002
+
+[widget.cpu]
+show_value = false
+
+[widget.launcher]
+color = "secondary"
+
+[widget.media]
+color = "secondary"
+hide_when_no_media = true
+max_length = 40
+min_length = 0
+rotate_album_art = true
+title_scroll = "on_hover"
+
+[widget.network]
+color = "secondary"
+show_label = false
+
+[widget.notifications]
+color = "secondary"
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.ram]
+show_value = false
+
+[widget.session]
+color = "error"
+glyph = "hyprland"
+scale = 1.2000000000000002
+
+[widget.spacer_1]
+length = 15
+type = "spacer"
+
+[widget.sysmon_2]
+glyph = "gpu-usage"
+show_value = false
+stat = "gpu_temp"
+type = "sysmon"
+
+[widget.sysmon_3]
+glyph = "cpu-2"
+stat = "ram_used"
+type = "sysmon"
+
+[widget.taskbar]
+group_by_workspace = true
+hide_empty_workspaces = true
+workspace_label_placement = "inside"
+
+[widget.temp]
+show_value = false
+
+[widget.tray]
+capsule = true
+capsule_fill = "on_secondary"
+drawer = true
+
+[widget.volume]
+color = "secondary"
+show_label = false
+
+[widget.wallhaven]
+color = "secondary"
+type = "noctalia/wallhaven:wallhaven"
+
+[widget.workspaces]
+active_pill_size = 2.5
+capsule = true
+capsule_fill = "on_primary"
+inactive_pill_size = 1.0
+pill_scale = 0.8
+show_labels = false
+style = "focus_hint"
