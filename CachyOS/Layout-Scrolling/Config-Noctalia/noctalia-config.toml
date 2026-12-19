@@ -9,7 +9,7 @@ order = [ "default" ]
     center = [ "taskbar" ]
     color = "secondary"
     concave_edge_corners = true
-    end = [ "tray", "spacer_1", "group:g1", "spacer_1", "group:g3", "spacer_1", "session" ]
+    end = [ "tray", "spacer_1", "group:g3", "spacer_1", "group:g1", "spacer_1", "session" ]
     font_scale = 1.1999999806284904
     margin_edge = 0
     margin_ends = 0
@@ -43,7 +43,7 @@ order = [ "default" ]
         enabled = true
         fill = "surface_container"
         id = "g2"
-        members = [ "notifications", "privacy", "network", "bluetooth", "brightness", "volume" ]
+        members = [ "notifications", "privacy", "network", "bluetooth", "volume", "brightness" ]
         opacity = 0.5
         padding = 8.0
 
@@ -76,22 +76,124 @@ sidebar_section = "none"
 
 [desktop_widgets]
 schema_version = 2
-widget_order = []
+widget_order = [
+    "desktop-widget-0000000000000001",
+    "desktop-widget-0000000000000002",
+    "desktop-widget-0000000000000003",
+    "desktop-widget-0000000000000004",
+    "desktop-widget-0000000000000005"
+]
 
     [desktop_widgets.grid]
-    cell_size = 16
+    cell_size = 8
     major_interval = 4
     visible = true
 
-    [desktop_widgets.widget]
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 352.0
+    box_width = 312.0
+    cx = 1748.0
+    cy = 364.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "calendar"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background_opacity = 0.7000000000000001
+        show_events = false
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 160.0
+    box_width = 312.0
+    cx = 1748.0
+    cy = 636.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sysmon"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background_opacity = 0.7000000000000001
+        show_label = true
+        stat = "cpu_usage"
+        stat2 = "cpu_temp"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000003]
+    box_height = 160.0
+    box_width = 312.0
+    cx = 1748.0
+    cy = 92.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
+        background_opacity = 0.7000000000000001
+        background_padding = 0
+        clock_style = "analog"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000004]
+    box_height = 56.0
+    box_width = 72.0
+    cx = 1640.0
+    cy = 44.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "weather"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
+        background = false
+
+    [desktop_widgets.widget.desktop-widget-0000000000000005]
+    box_height = 24.0
+    box_width = 72.0
+    cx = 1856.0
+    cy = 144.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "label"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
+        background = false
+        description = ""
+        font_family = "JetBrainsMono Nerd Font"
+        opacity = 1.0
+        title = "Hyprland"
 
 [dock]
-auto_hide = true
 enabled = true
-launcher_position = "start"
-position = "right"
+launcher_position = "end"
+pinned = [
+    "org.kde.dolphin",
+    "firefox",
+    "kitty",
+    "cachyos-pi",
+    "spotify-launcher",
+    "brave-browser",
+    "google-chrome",
+    "org.gnome.TextEditor",
+    "obsidian",
+    "onlyoffice-desktopeditors",
+    "org.godotengine.Godot",
+    "org.kicad.kicad",
+    "com.microsoft.VSCode",
+    "steam",
+    "discord",
+    "com.slack.Slack",
+    "blender"
+]
 reserve_space = false
 show_dots = true
+smart_auto_hide = true
 
 [idle]
 behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
@@ -210,7 +312,7 @@ background_opacity = 0.8999999798834324
 
 [plugin_settings."noctalia/wallhaven"]
 browser_placement = "floating"
-browser_position = "center"
+browser_position = "top_center"
 download_dir = "/home/henri-alvin/Images/Wallpapers"
 
 [plugins]
@@ -222,11 +324,11 @@ enabled = [
     "noctalia/translator",
     "noctalia/timer",
     "noctalia/mpvpaper",
-    "noctalia/wallhaven",
     "noctalia/wallpaper_depth",
     "noctalia/umbriel-companion",
     "barrulus/umbriel-shaders",
-    "noctalia/world_clock"
+    "noctalia/world_clock",
+    "noctalia/wallhaven"
 ]
 
 [shell]
@@ -244,10 +346,10 @@ settings_show_advanced = true
     [shell.panel]
     open_near_click_control_center = true
     session_placement = "floating"
-    session_position = "bottom_center"
+    session_position = "top_center"
     transparency_mode = "soft"
     wallpaper_placement = "floating"
-    wallpaper_position = "center"
+    wallpaper_position = "top_center"
 
     [shell.screen_corners]
     enabled = true
@@ -311,16 +413,16 @@ wallpaper_scheme = "m3-tonal-spot"
 directory = "/home/henri-alvin/Images/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
 
     [wallpaper.last]
-    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/henri-alvin/Images/Wallpapers/arseniy-chebynkin-tokyo-street-night.jpg"
+    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
 
 [widget.battery]
 color = "secondary"
@@ -350,11 +452,10 @@ show_value = false
 color = "secondary"
 
 [widget.media]
-color = "secondary"
 hide_when_no_media = true
-max_length = 40
-min_length = 0
+max_length = 150
 rotate_album_art = true
+show_progress = true
 title_scroll = "on_hover"
 
 [widget.network]
@@ -408,7 +509,6 @@ color = "secondary"
 show_label = false
 
 [widget.wallhaven]
-color = "secondary"
 type = "noctalia/wallhaven:wallhaven"
 
 [widget.workspaces]

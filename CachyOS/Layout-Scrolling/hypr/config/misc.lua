@@ -6,7 +6,7 @@ hl.config({
         column_width = 0.5,
         wrap_focus = false,
         wrap_swapcol = false,
-	explicit_column_widths = "0.5, 1.0",
+	explicit_column_widths = "0.333, 0.5, 0.667",
         follow_min_visible = 0.8,
     },    
     ecosystem = {
