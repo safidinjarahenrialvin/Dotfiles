@@ -15,7 +15,6 @@ hl.config({
 		-- Configuration du pavé tactile (Touchpad)
 		touchpad = {
 			natural_scroll = true, -- Change par false si le sens actuel te déplaît
-			disable_while_typing = true,
 		},
 	},
 	-- Uncomment the section below to enable software cursors; this can help with cursor display or behavior issues

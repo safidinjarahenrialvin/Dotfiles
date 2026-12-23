@@ -1,16 +1,32 @@
-# Caches générés automatiquement
 .cache/
-.cache/wallpaper-thumbs/
+# caches générés
 
-# Ne jamais tracker tout un dossier .config par accident
-# (on ajoutera fichier par fichier ou sous-dossier par sous-dossier explicitement)
-
-# Fichiers sensibles / secrets potentiels
 *.token
+# fichiers de jetons
 *_history
+# historiques de commandes
 .netrc
+# identifiants réseau
+.env
+# variables pouvant contenir des secrets
 .ssh/
+# dossier SSH
+id_ed25519*
+# clés SSH (la publique est aussi exclue)
+id_rsa*
+# anciennes clés RSA
+*.pem
+# clés et certificats PEM
+*.key
+# clés privées
 
-# Fichiers temporaires / verrous
 *.swp
-*.lock
+# fichiers temporaires de Vim
+*~
+# copies de secours d'éditeurs
+*.bak*
+# sauvegardes .bak, .bak-expert, etc.
+*.avant
+# tes sauvegardes .avant
+*.ok
+# tes versions de référence .ok

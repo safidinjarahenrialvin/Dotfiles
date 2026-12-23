@@ -14,7 +14,7 @@ hl.window_rule({
 
 -- Gaming
 local gamingApps = "^(steam_app.*|gamescope)$"
-local gamingWorkspace = "name:w"
+local gamingWorkspace = "name:g"
 
 hl.window_rule({ match = { content = "game" }, workspace = gamingWorkspace })
 hl.window_rule({ match = { xdg_tag = "^(.*game.*)$" }, workspace = gamingWorkspace, fullscreen_state = 2, content = "game", sync_fullscreen = true })
@@ -140,11 +140,11 @@ hl.window_rule({
 })
 
 
-hl.window_rule({
-	name  = "no-gaps-wtv1",
-    	match = { float = false, workspace = "w[tv1]" },
-    	border_size = 0,
-})
+-- hl.window_rule({
+-- 	name  = "no-gaps-wtv1",
+--     	match = { float = false, workspace = "w[tv1]" },
+--     	border_size = 0,
+-- })
 
 hl.window_rule({
 	name = "no-gaps-f1",
