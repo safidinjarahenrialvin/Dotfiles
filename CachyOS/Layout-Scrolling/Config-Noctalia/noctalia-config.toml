@@ -1,63 +1,45 @@
 [accessibility]
 ui_scale = 1.2
 
-[bar]
-order = [ "default" ]
+[bar.default]
+background_opacity = 0.8999999798834324
+center = [ "clock" ]
+color = "secondary"
+concave_edge_corners = true
+end = [
+    "tray",
+    "spacer_1",
+    "volume",
+    "brightness",
+    "network",
+    "spacer_1",
+    "privacy",
+    "group:g1",
+    "spacer_1",
+    "control-center"
+]
+margin_edge = 0
+margin_ends = 0
+radius_bottom_left = 12
+radius_bottom_right = 12
+radius_top_left = 0
+radius_top_right = 0
+scale = 1.250000011175871
+start = [ "launcher", "spacer_1", "taskbar", "spacer_1", "cpu", "ram", "temp" ]
+thickness = 37
+widget_spacing = 10
 
-    [bar.default]
-    background_opacity = 0.8999999798834324
-    center = [ "taskbar" ]
-    color = "secondary"
-    concave_edge_corners = true
-    end = [ "tray", "spacer_1", "group:g3", "spacer_1", "group:g1", "spacer_1", "session" ]
-    font_scale = 1.1999999806284904
-    margin_edge = 0
-    margin_ends = 0
-    position = "left"
-    radius_bottom_left = 0
-    radius_bottom_right = 12
-    radius_top_left = 0
-    radius_top_right = 12
-    scale = 1.2000000104308128
-    start = [ "control-center", "spacer_1", "clock", "spacer_1", "group:g2" ]
-    thickness = 40
-    widget_spacing = 12
-
-        [[bar.default.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border = "secondary"
-        border_width = 0.5
-        enabled = true
-        fill = "surface_container"
-        id = "g1"
-        members = [ "cpu", "ram", "temp" ]
-        opacity = 0.5
-        padding = 8.0
-
-        [[bar.default.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border = "secondary"
-        border_width = 0.5
-        enabled = true
-        fill = "surface_container"
-        id = "g2"
-        members = [ "notifications", "privacy", "network", "bluetooth", "volume", "brightness" ]
-        opacity = 0.5
-        padding = 8.0
-
-        [[bar.default.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border = "secondary"
-        border_width = 0.5
-        enabled = true
-        fill = "surface_container"
-        id = "g3"
-        members = [ "media", "wallhaven", "battery" ]
-        opacity = 0.5
-        padding = 8.0
+    [[bar.default.capsule_group]]
+    accordion = true
+    accordion_direction = "start"
+    border = "secondary"
+    border_width = 0.5
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "notifications", "bar", "wallhaven", "notes", "battery", "bluetooth" ]
+    opacity = 0.8999999761581421
+    padding = 6.0
 
 [battery]
 warning_threshold = 40
@@ -74,122 +56,26 @@ enabled = true
 [control_center]
 sidebar_section = "none"
 
-[desktop_widgets]
-schema_version = 2
-widget_order = [
-    "desktop-widget-0000000000000001",
-    "desktop-widget-0000000000000002",
-    "desktop-widget-0000000000000003",
-    "desktop-widget-0000000000000004",
-    "desktop-widget-0000000000000005"
-]
-
-    [desktop_widgets.grid]
-    cell_size = 8
-    major_interval = 4
-    visible = true
-
-    [desktop_widgets.widget.desktop-widget-0000000000000001]
-    box_height = 352.0
-    box_width = 312.0
-    cx = 1748.0
-    cy = 364.0
-    output = "eDP-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "calendar"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
-        background_opacity = 0.7000000000000001
-        show_events = false
-
-    [desktop_widgets.widget.desktop-widget-0000000000000002]
-    box_height = 160.0
-    box_width = 312.0
-    cx = 1748.0
-    cy = 636.0
-    output = "eDP-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "sysmon"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
-        background_opacity = 0.7000000000000001
-        show_label = true
-        stat = "cpu_usage"
-        stat2 = "cpu_temp"
-
-    [desktop_widgets.widget.desktop-widget-0000000000000003]
-    box_height = 160.0
-    box_width = 312.0
-    cx = 1748.0
-    cy = 92.0
-    output = "eDP-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "clock"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
-        background_opacity = 0.7000000000000001
-        background_padding = 0
-        clock_style = "analog"
-
-    [desktop_widgets.widget.desktop-widget-0000000000000004]
-    box_height = 56.0
-    box_width = 72.0
-    cx = 1640.0
-    cy = 44.0
-    output = "eDP-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "weather"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
-        background = false
-
-    [desktop_widgets.widget.desktop-widget-0000000000000005]
-    box_height = 24.0
-    box_width = 72.0
-    cx = 1856.0
-    cy = 144.0
-    output = "eDP-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "label"
-
-        [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
-        background = false
-        description = ""
-        font_family = "JetBrainsMono Nerd Font"
-        opacity = 1.0
-        title = "Hyprland"
-
 [dock]
+concave_edge_corners = false
 enabled = true
-launcher_position = "end"
+icon_size = 60
 pinned = [
-    "org.kde.dolphin",
     "firefox",
-    "kitty",
-    "cachyos-pi",
-    "spotify-launcher",
-    "brave-browser",
-    "google-chrome",
-    "org.gnome.TextEditor",
     "obsidian",
-    "onlyoffice-desktopeditors",
-    "org.godotengine.Godot",
-    "org.kicad.kicad",
+    "kitty",
     "com.microsoft.VSCode",
+    "cachyos-pi",
     "steam",
+    "onlyoffice-desktopeditors",
     "discord",
+    "org.kicad.kicad",
     "com.slack.Slack",
-    "blender"
+    "spotify-launcher",
+    "org.telegram.desktop",
+    "org.godotengine.Godot",
+    "org.gnome.TextEditor",
+    "org.kde.dolphin"
 ]
 reserve_space = false
 show_dots = true
@@ -222,7 +108,7 @@ blurred_desktop = true
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1", "lockscreen-widget-0000000000000001" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-login-box@HDMI-A-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -260,9 +146,9 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1", 
 
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 70.0
-    box_width = 400.0
+    box_width = 416.0
     cx = 960.0
-    cy = 807.0
+    cy = 796.0
     output = "eDP-1"
     placement_height = 1080.0
     placement_width = 1920.0
@@ -271,10 +157,10 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1", 
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.9
+        background_opacity = 0.88
         background_radius = 12.0
         center_password_text = true
-        input_opacity = 0.9500000000000001
+        input_opacity = 0.9
         input_radius = 6.0
         layout = "compact"
         show_caps_lock = true
@@ -288,14 +174,14 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1", 
         show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 272.0
-    box_width = 784.0
+    box_height = 240.0
+    box_width = 480.0
     cx = 960.0
-    cy = 508.0
+    cy = 540.0
     output = "eDP-1"
     placement_height = 1080.0
     placement_width = 1920.0
-    rotation = 0.0
+    rotation = -0.0
     type = "clock"
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
@@ -310,26 +196,15 @@ background_opacity = 0.8999999798834324
 [osd]
 background_opacity = 0.8999999798834324
 
+[plugin_settings."noctalia/notes"]
+notes_dir = "/home/henri-alvin/Hnr/My-vault/03_DAILY/Todo"
+
 [plugin_settings."noctalia/wallhaven"]
-browser_placement = "floating"
-browser_position = "top_center"
+api_key = "ZDompi9qQAF9JY1sB6VIOdIFrwrigF6b"
 download_dir = "/home/henri-alvin/Images/Wallpapers"
 
 [plugins]
-enabled = [
-    "noctalia/lyrics",
-    "noctalia/notes",
-    "noctalia/screen_recorder",
-    "noctalia/kaomoji",
-    "noctalia/translator",
-    "noctalia/timer",
-    "noctalia/mpvpaper",
-    "noctalia/wallpaper_depth",
-    "noctalia/umbriel-companion",
-    "barrulus/umbriel-shaders",
-    "noctalia/world_clock",
-    "noctalia/wallhaven"
-]
+enabled = [ "noctalia/notes", "noctalia/wallhaven", "noctalia/timer", "noctalia/world_clock" ]
 
 [shell]
 clipboard_image_action_command = "swash --stdin --name \"swash-$(date +'%Y-%m-%d_%H:%M:%S').png\""
@@ -346,13 +221,8 @@ settings_show_advanced = true
     [shell.panel]
     open_near_click_control_center = true
     session_placement = "floating"
-    session_position = "top_center"
+    session_position = "center_right"
     transparency_mode = "soft"
-    wallpaper_placement = "floating"
-    wallpaper_position = "top_center"
-
-    [shell.screen_corners]
-    enabled = true
 
     [shell.screenshot]
     copy_to_clipboard = false
@@ -361,6 +231,7 @@ settings_show_advanced = true
     save_to_file = false
 
     [shell.session]
+    grid = true
     grid_columns = 1
 
         [[shell.session.actions]]
@@ -413,54 +284,47 @@ wallpaper_scheme = "m3-tonal-spot"
 directory = "/home/henri-alvin/Images/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
+    path = "/home/henri-alvin/Images/Wallpapers/5816680-3840x2160-desktop-hd-cool-anime-background-image.jpg"
 
     [wallpaper.last]
-    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
-
-    [wallpaper.monitors.HDMI-A-1]
-    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
+    path = "/home/henri-alvin/Images/Wallpapers/5816680-3840x2160-desktop-hd-cool-anime-background-image.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/henri-alvin/Images/Wallpapers/cityscape-serenity-with-feline-companion-backiee-8K.jpg"
+    path = "/home/henri-alvin/Images/Wallpapers/5816680-3840x2160-desktop-hd-cool-anime-background-image.jpg"
+
+[widget.bar]
+type = "noctalia/timer:bar"
 
 [widget.battery]
-color = "secondary"
-show_label = false
-
-[widget.bluetooth]
-color = "secondary"
-
-[widget.brightness]
-color = "secondary"
 show_label = false
 
 [widget.clock]
 color = "secondary"
 format = "{:%H:%M %A %m/%d/%y}"
-tooltip_format = "{:%A %d %B %Y}"
-vertical_format = "{:%H\\n%M}"
 
 [widget.control-center]
-custom_image = "/usr/share/icons/cachyos.svg"
-scale = 1.2000000000000002
+color = "on_primary_container"
+glyph = "hyprland"
+scale = 1.1500000000000001
 
 [widget.cpu]
-show_value = false
+visualization = "none"
 
 [widget.launcher]
 color = "secondary"
+custom_image = "/usr/share/icons/cachyos.svg"
+glyph = ""
+scale = 1.1500000000000001
 
 [widget.media]
 hide_when_no_media = true
-max_length = 150
-rotate_album_art = true
-show_progress = true
 title_scroll = "on_hover"
 
 [widget.network]
 color = "secondary"
-show_label = false
+
+[widget.notes]
+type = "noctalia/notes:notes"
 
 [widget.notifications]
 color = "secondary"
@@ -469,15 +333,13 @@ color = "secondary"
 hide_inactive = true
 
 [widget.ram]
-show_value = false
+visualization = "none"
 
 [widget.session]
 color = "error"
-glyph = "hyprland"
-scale = 1.2000000000000002
 
 [widget.spacer_1]
-length = 15
+length = 10
 type = "spacer"
 
 [widget.sysmon_2]
@@ -494,19 +356,20 @@ type = "sysmon"
 [widget.taskbar]
 group_by_workspace = true
 hide_empty_workspaces = true
-workspace_label_placement = "inside"
+workspace_label_placement = "centered"
 
 [widget.temp]
-show_value = false
+show_value = true
+visualization = "none"
 
 [widget.tray]
 capsule = true
 capsule_fill = "on_secondary"
+capsule_opacity = 0.9
 drawer = true
 
 [widget.volume]
 color = "secondary"
-show_label = false
 
 [widget.wallhaven]
 type = "noctalia/wallhaven:wallhaven"
@@ -518,4 +381,3 @@ capsule_fill = "on_primary"
 inactive_pill_size = 1.0
 pill_scale = 0.8
 show_labels = false
-style = "focus_hint"
